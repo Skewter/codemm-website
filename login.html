@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Client Login | Codemm Services</title>
+    <meta name="description" content="Secure client portal login for Codemm Services.">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 60'><rect width='60' height='60' rx='12' fill='%23172B4D'/><path d='M 27 20 L 17 30 L 27 40' stroke='white' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/><path d='M 43 20 L 53 30 L 43 40' stroke='white' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/><path d='M 39 16 L 31 44' stroke='white' stroke-width='4' stroke-linecap='round'/></svg>">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="bg-pattern"></div>
+    <div class="glow-orb orb-2"></div>
+    
+    <header class="header">
+        <div class="container header-inner">
+            <a href="index.html" class="logo-link" aria-label="Codemm Services Home">
+                <svg width="150" height="37.5" viewBox="0 0 240 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <rect x="5" y="5" width="50" height="50" rx="10" fill="#172B4D" />
+                  <path d="M 22 20 L 14 30 L 22 40" stroke="white" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+                  <path d="M 38 20 L 46 30 L 38 40" stroke="white" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+                  <path d="M 34 16 L 26 44" stroke="white" stroke-width="3.5" stroke-linecap="round" />
+                  <text x="65" y="34" font-family="'Outfit', sans-serif" font-size="30" font-weight="800" fill="#172B4D">Codemm</text>
+                  <text x="67" y="50" font-family="'Outfit', sans-serif" font-size="12" font-weight="800" letter-spacing="3" fill="#00A389">SERVICES</text>
+                </svg>
+            </a>
+            <nav class="nav">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="about.html" class="nav-link">About Us</a>
+                <a href="services.html" class="nav-link">Services</a>
+                <a href="ai-solutions.html" class="nav-link">AI Solutions</a>
+                <a href="login.html" class="nav-link" style="color: var(--primary);">Client Login</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="section">
+            <div class="container about-grid" style="align-items: center; margin-top: 40px;">
+                
+                <div class="welcome-content fade-up" style="padding-right: 20px;">
+                    <h1 class="hero-title" style="font-size: 3rem; margin-bottom: 24px;">Welcome <span class="text-gradient">Back</span></h1>
+                    <p class="section-desc" style="font-size: 1.15rem;">Sign in to your dedicated client portal. Here you can track your project milestones in real-time, review deliverables, and communicate securely with your dedicated engineering team.</p>
+                    
+                    <div class="card" style="margin-top: 48px; background: rgba(255,255,255,0.7); border-color: rgba(255,255,255,0.9); box-shadow: 0 10px 30px rgba(0,0,0,0.03);">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="var(--accent)" opacity="0.2" style="margin-bottom: 16px;"><path d="M3 21c3 0 7-1 7-8V5c0-1.25-.756-2.017-2-2H4c-1.25 0-2 .772-2 2v12c0 4.673 2.288 6 5 6zm0-16h4v8H3V5zm15 16c3 0 7-1 7-8V5c0-1.25-.757-2.017-2-2h-4c-1.25 0-2 .772-2 2v12c0 4.673 2.288 6 5 6zm0-16h4v8h-4V5z"></path></svg>
+                        <p style="font-style: italic; margin-bottom: 24px; color: var(--primary); font-size: 1.05rem;">"The Codemm portal made it incredibly easy to track our web development project. True transparency and excellent communication."</p>
+                        <div style="display: flex; align-items: center; gap: 16px;">
+                            <div style="width: 48px; height: 48px; border-radius: 50%; background: linear-gradient(135deg, var(--primary), var(--accent)); color: white; display:flex; align-items:center; justify-content:center; font-weight:800; font-size: 1.2rem;">R</div>
+                            <div>
+                                <h4 style="font-size: 1rem; margin:0; color: var(--primary); filter: blur(4px); user-select: none;">Rahul Sharma</h4>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-container fade-up" style="margin: 0; width: 100%; max-width: 100%; animation-delay: 0.2s;">
+                    <div class="form-header" style="text-align: left; margin-bottom: 32px;">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="2" style="margin-bottom: 16px;"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+                        <h2 style="font-size: 1.8rem; margin-bottom: 8px;">Client Portal</h2>
+                        <p class="text-muted" style="font-size: 0.95rem;">Enter your credentials to securely access your dashboard.</p>
+                    </div>
+                    
+                    <div id="loginAlert" class="alert"></div>
+
+                    <form id="loginForm">
+                        <div class="form-group">
+                            <label class="form-label" for="loginEmail">Email Address</label>
+                            <input type="email" id="loginEmail" class="form-control" placeholder="Enter your email" required>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="loginPassword">Password</label>
+                            <input type="password" id="loginPassword" class="form-control" placeholder="Enter your password" required minlength="6">
+                            <a href="forgot-password.html" style="display: block; text-align: right; margin-top: 8px; font-size: 0.85rem; color: var(--accent); font-weight: 500;">Forgot Password?</a>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full btn-large" style="margin-top: 16px;">Log In Securely</button>
+                    </form>
+                </div>
+
+            </div>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
