@@ -1,0 +1,12 @@
+<svg width="800" height="200" viewBox="0 0 240 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@800&amp;display=swap');
+    text { font-family: 'Outfit', sans-serif; }
+  </style>
+  <rect x="5" y="5" width="50" height="50" rx="10" fill="#172B4D" />
+  <path d="M 22 20 L 14 30 L 22 40" stroke="white" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 38 20 L 46 30 L 38 40" stroke="white" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 34 16 L 26 44" stroke="white" stroke-width="3.5" stroke-linecap="round" />
+  <text x="65" y="34" font-size="30" font-weight="800" fill="#172B4D">Codemm</text>
+  <text x="67" y="50" font-size="12" font-weight="800" letter-spacing="3" fill="#00A389">SERVICES</text>
+</svg>
